@@ -1,0 +1,3 @@
+﻿  pr10_sistem.cpp
+C:\Users\328-4\Documents\pr10_sistem\pr10_sistem.cpp(67,12): warning C4101: load: неиспользованная локальная переменная
+  pr10_sistem.vcxproj -> C:\Users\328-4\Documents\pr10_sistem\x64\Debug\pr10_sistem.exe
